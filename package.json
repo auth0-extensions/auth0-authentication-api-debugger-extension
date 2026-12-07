@@ -36,7 +36,7 @@
     ]
   },
   "dependencies": {
-    "auth0": "2.17.0",
+    "auth0": "4.0.0",
     "auth0-extension-express-tools": "2.1.0",
     "auth0-extension-tools": "1.5.2",
     "auth0-oauth2-express": "1.2.0",
